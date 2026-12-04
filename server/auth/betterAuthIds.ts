@@ -58,9 +58,9 @@ export function normalizeAuthId(value: unknown): string | null {
   const idBytes = bytesToHex((value as { id?: unknown }).id);
   if (idBytes) return idBytes;
 
-  const toString = (value as { toString?: unknown }).toString;
-  if (typeof toString === "function" && toString !== Object.prototype.toString) {
-    const text = toString.call(value);
+  const toStringMethod = (value as { toString?: unknown }).toString;
+  if (typeof toStringMethod === "function" && toStringMethod !== Object.prototype.toString) {
+    const text = toStringMethod.call(value);
     if (typeof text === "string" && OBJECT_ID_HEX.test(text)) return text;
   }
 
