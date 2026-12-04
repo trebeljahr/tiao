@@ -34,7 +34,7 @@ const zenOldMincho = localFont({
 
 const plausibleDomain = "playtiao.com";
 const plausibleScriptUrl =
-  "https://plausible.trebeljahr.com/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js";
+  "https://plausible.trebeljahr.com/js/script.file-downloads.outbound-links.pageview-props.revenue.tagged-events.js";
 
 export const metadata: Metadata = {
   title: {
