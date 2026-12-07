@@ -16,12 +16,12 @@
   },
   "dependencies": {
     "@apple/app-store-server-library": "^3.1.0",
-    "@aws-sdk/client-s3": "^3.1178.0",
-    "@aws-sdk/s3-request-presigner": "^3.1178.0",
+    "@aws-sdk/client-s3": "^3.1180.0",
+    "@aws-sdk/s3-request-presigner": "^3.1180.0",
     "@resvg/resvg-js": "2.6.2",
-    "@sentry/node": "^11.19.0",
+    "@sentry/node": "^11.20.0",
     "bcrypt": "^6.0.0",
-    "better-auth": "^1.7.28",
+    "better-auth": "^1.7.29",
     "bullmq": "^6.7.10",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
@@ -37,7 +37,7 @@
     "rate-limit-redis": "^6.0.2",
     "satori": "0.63.2",
     "stripe": "^23.2.0",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@types/bcrypt": "^6.0.0",

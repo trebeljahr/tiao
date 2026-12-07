@@ -91,7 +91,7 @@ jobs:
       - run: node scripts/release/plan.mjs credentials android
         if: needs.plan.outputs.mode == 'signed'
       - uses: pnpm/action-setup@v6
-      - uses: actions/setup-java@v5
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
