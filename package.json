@@ -79,14 +79,14 @@
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@playwright/test": "^1.65.1",
-    "concurrently": "^10.0.7",
+    "@biomejs/biome": "^2.6.11",
+    "@playwright/test": "^1.66.0",
+    "concurrently": "^10.1.0",
     "discord.js": "^14.28.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
-    "mongodb": "^7.9.1",
-    "tsx": "^4.23.15"
+    "lint-staged": "^17.7.0",
+    "mongodb": "^7.10.0",
+    "tsx": "^4.23.16"
   },
   "pnpm": {
     "overrides": {
