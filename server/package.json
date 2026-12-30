@@ -31,7 +31,7 @@
     "ioredis": "^6.1.0",
     "jimp": "^1.7.0",
     "mongodb": "^7.9.1",
-    "mongoose": "^9.13.1",
+    "mongoose": "^9.13.5",
     "morgan": "^1.12.1",
     "multer": "^2.5.0",
     "rate-limit-redis": "^6.0.2",
